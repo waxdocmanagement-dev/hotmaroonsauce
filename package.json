@@ -1,0 +1,13 @@
+{
+  "name": "hot-maroon-sauce",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --check public/store.js && node --check public/services.js && node --experimental-sqlite --test",
+    "dev": "npx --yes wrangler@4.169.0 dev",
+    "deploy": "npx --yes wrangler@4.169.0 deploy",
+    "build": "npx --yes wrangler@4.169.0 deploy --dry-run"
+  }
+}

@@ -1,0 +1,372 @@
+.gourmet-home {
+  --black:#100a06;
+  --ivory:#fff5e6;
+  --muted:#ddcbb8;
+  --gold:#e6c18a;
+  --line:#d2a36356;
+  --cream:#f0e5d3;
+  --cocoa:#291a12;
+  --gutter:clamp(1.35rem,6vw,7.3rem);
+  background:var(--black);
+}
+.gourmet-home h1,.gourmet-home h2,.gourmet-home h3 { font-family:Georgia,"Times New Roman",serif; }
+.gourmet-home h2 { font-size:clamp(2.15rem,4.65vw,4rem); line-height:1.06; }
+.gourmet-home h3 { font-size:clamp(1.6rem,2.3vw,2rem); }
+.gourmet-home .eyebrow { letter-spacing:.21em; font-size:.72rem; font-weight:650; }
+.gourmet-header { grid-template-columns:1fr auto 1fr; padding-inline:var(--gutter); min-height:94px; margin-bottom:-94px; background:linear-gradient(#100a06d9,#100a0600); border:0; transition:background .25s; }
+.gourmet-header.gourmet-scrolled { background:#100a06fa; box-shadow:0 1px #d2a36350; }
+.gourmet-header .wordmark { justify-self:start; }
+.gourmet-header .brand-logo { height:clamp(3.2rem,5.3vw,4.75rem); }
+.gourmet-header nav a { font-size:.86rem; }
+.gourmet-header nav a[aria-current="page"] { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.65rem; }
+.gourmet-header .header-utilities { gap:clamp(.45rem,1.15vw,1.2rem); }
+.gourmet-header .header-utilities button,.gourmet-header .header-account { display:inline-flex; align-items:center; justify-content:center; min-width:36px; min-height:42px; padding:.3rem; }
+.gourmet-header .cart-button { border:0; }
+.gourmet-home .gold,.gourmet-home .outline { border-radius:.3rem; }
+.gourmet-home .gold { background:#d2a363; border-color:#d2a363; color:#1b100a; }
+.gourmet-home .gold:hover { background:#efd0a4; }
+.gourmet-header .header-campaign { border-radius:2rem; white-space:nowrap; font-size:.75rem; }
+.food--steak { --food:url("/brand/gourmet-steak.webp"); }
+.food--pepper { --food:url("/brand/gourmet-pepper.webp"); }
+.food--chicken { --food:url("/brand/gourmet-chicken.webp"); }
+.food--seafood { --food:url("/brand/gourmet-seafood.webp"); }
+.gourmet-hero { position:relative; }
+.gourmet-slide {
+  background-image:linear-gradient(90deg,#100a06f0 0%,#100a06b2 26%,#100a0652 51%,transparent 74%),linear-gradient(0deg,#100a06d1,transparent 30%),var(--food);
+  background-position:center; background-size:cover; min-height:clamp(43rem,57vw,51rem);
+  display:grid; grid-template-columns: minmax(0, .84fr) minmax(0,1.16fr); align-items:center;
+  padding:8.5rem var(--gutter) 4.5rem; position:relative;
+  animation:gourmet-in .38s ease-out both;
+}
+@keyframes gourmet-in { from { opacity:.66; } to { opacity:1; } }
+.scene-copy { position:relative; z-index:1; max-width:38rem; }
+.scene-copy h1,.scene-copy h2 { font-size:clamp(3.6rem,7vw,6.65rem); line-height:.9; letter-spacing:-.055em; margin:.18em 0 .24em; }
+.scene-copy p:not(.eyebrow) { max-width:29ch; color:#f1e3d4; font-size:clamp(1rem,1.35vw,1.2rem); }
+.scene-copy .actions { gap:.8rem; margin-top:1.7rem; }
+.scene-copy .outline { border-color:#e6c18a9c; background:#100a0652; }
+.scene-bottles { position:absolute; bottom:4.2rem; right:var(--gutter); pointer-events:none; }
+[data-slide="1"] .scene-bottles { bottom:5.1rem; right:calc(var(--gutter) + 4vw); }
+.slide-controls { position:absolute; display:flex; right:var(--gutter); bottom:1.4rem; gap:.65rem; }
+.slide-controls button { min-width:42px; min-height:40px; color:var(--ivory); background:transparent; border:0; border-bottom:1px solid #e6c18a52; font-size:.8rem; }
+.slide-controls button[aria-pressed="true"] { color:var(--gold); border-bottom:2px solid var(--gold); }
+.brand-strip,.gourmet-heritage { color:var(--cocoa); background:var(--cream); color-scheme:light; }
+.brand-strip ul { display:grid; grid-template-columns:repeat(4,1fr); list-style:none; margin:0; padding:1.6rem var(--gutter); }
+.brand-strip li { display:grid; align-content:center; justify-items:center; gap:.55rem; min-height:89px; text-align:center; font:600 clamp(.9rem,1.6vw,1.2rem) Georgia,serif; padding:0 .7rem; }
+.brand-strip li+li { border-left:1px solid #9e76434f; }
+.brand-strip svg { color:#986222; }
+.gourmet-section { padding:clamp(2.8rem,5.2vw,5.4rem) var(--gutter); }
+.signature { background:radial-gradient(ellipse at 75% 30%,#2b1b14,#17100c 74%); scroll-margin-top:5.5rem; }
+.text-link { color:var(--gold); text-underline-offset:.42em; font-size:.88rem; }
+.signature-grid,.pairing-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(.85rem,1.8vw,1.7rem); margin-top:1rem; }
+.signature-card { border:1px solid #d2a36338; border-radius:.65rem; overflow:hidden; background:#21150f; }
+.signature-photo { display:grid; place-items:center end; min-height:clamp(14rem,22vw,21rem); padding:1.15rem 13% 1.15rem 1rem; background:linear-gradient(100deg,#11090700,#100a0652 72%,#100a06a8),var(--food) 65% center/cover; }
+.signature-photo .studio-bottle:first-child { width:clamp(50px,6vw,81px); filter:drop-shadow(0 12px 10px #100a06c0); }
+.signature-photo a:hover .studio-bottle { transform:translateY(-6px) rotate(-2deg); }
+.photo-note { background:#100a06e6; padding:.65rem; max-width:12rem; font-size:.8rem; color:var(--ivory); }
+.signature-copy { padding:1.15rem; }
+.signature-copy > p { min-height:3.9em; color:var(--muted); font-size:.94rem; margin:.2rem 0; }
+.signature-copy .segmented { gap:.4rem; margin:.7rem 0; }
+.signature-copy .segmented button { min-height:38px; padding:.4rem .8rem; }
+.signature-copy .segmented button[aria-pressed="true"] { color:#1b100a; background:var(--gold); border-color:var(--gold); }
+.variant-purchase { display:flex; gap:.65rem; flex-wrap:wrap; align-items:center; }
+.variant-purchase p { margin:0; font-variant-numeric:tabular-nums; }
+.gourmet-promo { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:2rem; padding:clamp(2.8rem,5vw,5rem) var(--gutter); min-height:clamp(28rem,45vw,37rem); background-size:cover; background-position:center; border-block:1px solid var(--line); }
+.gourmet-sale { background-image:linear-gradient(90deg,#160807bd,#2e0d13ed 69%),var(--food); }
+.gourmet-gifts { background-image:linear-gradient(90deg,#110a06ed 30%,#2113097a 100%),var(--food); }
+.promo-copy { max-width:35rem; }
+.promo-copy p:not(.eyebrow) { color:var(--muted); }
+.promo-art .bottle { width:clamp(56px,9vw,115px); }
+.gourmet-sale .bottle:first-child { --tilt:-16deg; translate:0 12%; }
+.gourmet-sale .bottle:last-child { --tilt:18deg; translate:0 -10%; }
+.gourmet-gifts .bottle:first-child { --tilt:-4deg; translate:0 -10%; }
+.gourmet-gifts .bottle:last-child { --tilt:12deg; translate:0 9%; }
+.gourmet-heritage { display:grid; grid-template-columns:1.05fr 1fr; gap:clamp(1.5rem,6vw,6rem); align-items:center; }
+.gourmet-heritage .eyebrow { color:#885720; }
+.gourmet-heritage p:not(.eyebrow) { max-width:44ch; }
+.heritage-photo { min-height:clamp(16rem,29vw,28rem); border-radius:.5rem; background:url("/brand/gourmet-heritage.webp") center/cover #5c3c2b; }
+.gourmet-pairings { background:#21150f; }
+.pairing { display:flex; align-items:end; min-height:clamp(12rem,20vw,19rem); padding:1.1rem; text-decoration:none; border-radius:.5rem; background:linear-gradient(0deg,#100a06dd,transparent 58%),var(--food) 70% center/cover; font:500 clamp(1.27rem,2.2vw,1.9rem) Georgia,serif; }
+.pairing:hover span { text-decoration:underline; }
+.gourmet-closing { text-align:center; padding:clamp(2.6rem,6vw,5rem) var(--gutter); }
+.gourmet-closing em { color:var(--gold); font-weight:400; }
+.gourmet-home .newsletter { background:#281a12; color:var(--ivory); border-block:1px solid var(--line); }
+.gourmet-home .site-footer { background:#100a06; }
+.gourmet-home .concierge-launch { background:#341711; color:#efc990; }
+.gourmet-home .footer-grid { grid-template-columns:minmax(0,1.25fr) repeat(3,minmax(0,1fr)); }
+.gourmet-home .footer-grid h2 { font:650 .78rem/1.3 system-ui,sans-serif; letter-spacing:.09em; }
+@media(max-width:1100px) { .gourmet-header .header-campaign { display:none; } }
+@media(max-width:850px) {
+  .gourmet-header { min-height:75px; margin-bottom:-75px; }
+  .gourmet-header .wordmark { justify-self:center; }
+  .gourmet-header .header-account { display:none; }
+}
+@media(max-width:680px) {
+  .gourmet-slide { grid-template-columns:minmax(0,1fr); align-items:start; min-height:730px; padding:7.5rem var(--gutter) 4rem; background-position:61% center; background-image:linear-gradient(180deg,#100a06f2 8%,#100a06db 34%,#100a063d 70%,#100a06ab),var(--food); }
+  .scene-copy h1,.scene-copy h2 { font-size:clamp(3.45rem,10.8vw,5rem); }
+  .scene-bottles,[data-slide="1"] .scene-bottles { right:var(--gutter); bottom:3.5rem; }
+  .brand-strip ul { grid-template-columns:repeat(2,1fr); gap:.8rem 0; }
+  .brand-strip li:nth-child(3) { border-left:0; }
+  .signature-grid,.pairing-grid,.gourmet-heritage,.gourmet-promo { grid-template-columns:minmax(0,1fr); }
+  .signature-photo { min-height:17rem; }
+  .signature-copy > p { min-height:0; }
+  .gourmet-sale .promo-copy { grid-row:1; }
+  .gourmet-promo { gap:.6rem; }
+  .gourmet-home .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .gourmet-home .bottle { animation:none; }
+}
+
+.gourmet-home {
+  --black:#100905;
+  --cocoa:#21120c;
+  --burgundy:#310b10;
+  --maroon:#650f1b;
+  --crimson:#8a1726;
+  --gold:#e9b65f;
+  --ivory:#f8edda;
+  --cream:#f0dfc4;
+  --muted:#c7b49a;
+}
+.food--holiday-hero { --food:url("/brand/holiday-hero.webp"); }
+.food--holiday-sale { --food:url("/brand/holiday-sale.webp"); }
+.food--holiday-gift { --food:url("/brand/holiday-gift.webp"); }
+.gourmet-home .gold { background:#e9b65f; border-color:#e9b65f; }
+.gourmet-header .header-campaign { gap:.42rem; }
+.header-campaign svg { width:17px; height:17px; }
+.gourmet-slide { min-height:clamp(43rem,53vw,51rem); background-position:center 57%; }
+.scene-copy h1,.scene-copy h2 { font-size:clamp(3.7rem,6.65vw,6.2rem); }
+.scene-copy .eyebrow { display:flex; align-items:center; gap:.8rem; }
+.scene-copy .eyebrow::before,.scene-copy .eyebrow::after { content:""; height:1px; width:clamp(1rem,3.3vw,3.7rem); background:linear-gradient(90deg,transparent,var(--gold)); }
+.scene-copy .eyebrow::after { background:linear-gradient(90deg,var(--gold),transparent); }
+.scene-copy .gold { border-radius:2rem; padding-inline:1.55rem; gap:.7rem; text-transform:uppercase; font-size:.76rem; }
+.scene-copy em,.gourmet-sale em { color:var(--gold); }
+.scene-bottles { bottom:5.8rem; right:clamp(2rem,16vw,16rem); }
+[data-slide="1"] .scene-bottles { right:clamp(1.7rem,11vw,12rem); bottom:4.1rem; }
+.gourmet-home .bottle:first-child { animation-duration:6.6s; }
+.gourmet-home .bottle:last-child { animation-duration:6.2s; }
+.gourmet-header .collections-menu { position:relative; border:0; padding:0; }
+.collections-menu summary { display:block; list-style:none; font-size:.86rem; font-weight:540; white-space:nowrap; }
+.collections-menu summary::-webkit-details-marker { display:none; }
+.collections-menu > div { position:absolute; inset:2rem auto auto -.7rem; display:grid; width:max-content; min-width:10.5rem; gap:.55rem; padding:.8rem; background:#1d100b; border:1px solid #c99a456e; }
+.collections-menu:not([open]) > div { display:none; }
+.gourmet-home .concierge-launch { width:3rem; height:3rem; justify-content:center; padding:0; border-radius:50%; background:#e9b65f; color:#21120c; }
+.gourmet-home .concierge-launch span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+.brand-strip ul { padding-block:1rem; }
+.brand-strip li { min-height:78px; }
+.signature { background:radial-gradient(ellipse at 75% 10%,#3a1317,#210c0e 85%); }
+.signature-card { border-color:#c99a458c; border-radius:.76rem; transition:transform .22s,border-color .22s; }
+.signature-card:hover { transform:translateY(-4px); border-color:#e9b65f; }
+.signature-photo { min-height:clamp(13rem,19vw,19rem); }
+.signature-photo .studio-bottle:first-child { width:clamp(48px,5.5vw,73px); }
+.signature-copy h3 a { text-decoration:none; }
+.signature-copy .variant-purchase .gold { gap:.65rem; min-height:40px; }
+.signature-copy .variant-purchase .gold span { transition:transform .21s; }
+.signature-copy .variant-purchase .gold:hover span { transform:translateX(3px); }
+.signature-copy .variant-purchase .gold { background:transparent; color:#f6cc83; border-color:#c99a45; }
+.signature-copy .variant-purchase .gold:hover { background:#e9b65f; color:#21120c; }
+.gourmet-promo { min-height:clamp(19rem,26vw,25rem); padding-block:1.7rem; background-position:center 61%; }
+.gourmet-sale { background-image:linear-gradient(90deg,#26070bf2 1%,#310b1070 50%,transparent 80%),var(--food); }
+.gourmet-sale .promo-copy { grid-area:1 / 1; }
+.gourmet-sale .promo-art { grid-area:1 / 2; justify-self:start; }
+.gourmet-sale h2 { font-style:italic; text-transform:uppercase; }
+.gourmet-sale h2::after,.gourmet-gifts h2::after { content:""; display:block; width:5rem; height:2px; background:linear-gradient(90deg,#e9b65f,transparent); margin-top:.6rem; }
+.gourmet-gifts { background-image:linear-gradient(90deg,#580e16ed 0%,#650f1b55 53%,transparent 90%),var(--food); }
+.gourmet-gifts .promo-art { justify-self:start; }
+.gourmet-home .promo-art .bottle { width:clamp(42px,5.1vw,77px); }
+.gourmet-sale .bottle:first-child,.gourmet-gifts .bottle:first-child { --tilt:-2deg; translate:0 3%; }
+.gourmet-sale .bottle:last-child,.gourmet-gifts .bottle:last-child { --tilt:2deg; translate:0 3%; }
+.gourmet-heritage { padding-block:clamp(1.5rem,3vw,3rem); }
+.heritage-photo { min-height:clamp(15rem,21vw,22rem); background-image:url("/brand/holiday-heritage.webp"); }
+.gourmet-pairings { padding-block:clamp(2rem,3vw,3.3rem); }
+.pairing { min-height:clamp(10rem,15vw,15.5rem); border:1px solid #c99a4569; }
+.holiday-footer { border-top:1px solid #c99a4572; }
+.gourmet-home .holiday-footer .footer-grid { grid-template-columns:1.05fr repeat(3,.75fr) 1.5fr; align-items:start; }
+.gourmet-home .holiday-footer .newsletter { display:block; margin:0; padding:0; background:none; border:0; color-scheme:dark; }
+.gourmet-home .holiday-footer .newsletter h2 { font:500 1.05rem Georgia,serif; }
+.holiday-footer .newsletter > div p { display:none; }
+.holiday-footer .newsletter-fields { margin-top:.65rem; }
+.holiday-footer .newsletter-fields input { background:#21120c; color:#f8edda; }
+.holiday-footer .newsletter-fields .gold { font-size:.78rem; padding-inline:.6rem; }
+.holiday-footer .footer-social { display:inline-grid; place-items:center; width:34px; height:34px; margin-top:.45rem; color:#e9b65f; border:1px solid #c99a4580; border-radius:50%; }
+.sale-lifestyle {
+  position:relative;
+  isolation:isolate;
+  display:grid;
+  align-items:center;
+  overflow:hidden;
+  min-height:clamp(36.25rem,45vw,42.5rem);
+  padding:3rem var(--gutter);
+  background:#21100e;
+  border-block:1px solid var(--line);
+}
+.sale-lifestyle-photo,.sale-lifestyle::after {
+  position:absolute;
+  inset:0;
+  z-index:0;
+}
+.sale-lifestyle-photo img { width:100%; height:100%; object-fit:cover; object-position:center 52%; }
+.sale-lifestyle::after {
+  content:"";
+  z-index:1;
+  pointer-events:none;
+  background:linear-gradient(90deg,#120907ef 0%,#1c0b0bd1 29%,#21101126 57%,transparent 76%);
+}
+.sale-lifestyle-copy { position:relative; z-index:2; max-width:39rem; }
+.sale-lifestyle-copy h2 {
+  font-size:clamp(3.25rem,5.15vw,5.1rem);
+  line-height:.99;
+  margin:.18em 0 .29em;
+}
+.sale-lifestyle-copy h2 em { color:var(--gold); }
+.sale-lifestyle-line { margin:.55rem 0 1.15rem; color:#f3e0c9; font-size:1.1rem; }
+.sale-lifestyle-offer { max-width:34ch; color:#e4be90; font-size:.9rem; }
+.sale-lifestyle-copy .gold { gap:.6rem; margin-top:.3rem; padding-inline:1.35rem; }
+@supports (animation-timeline: view()) {
+  @media(prefers-reduced-motion:no-preference) {
+    .sale-lifestyle-photo img {
+      animation:sale-lifestyle-camera linear both;
+      animation-timeline:view();
+    }
+    @keyframes sale-lifestyle-camera { from { transform:scale(1); } to { transform:scale(1.025); } }
+  }
+}
+@media(max-width:1020px) {
+  .sale-lifestyle { min-height:clamp(30rem,57vw,36.25rem); }
+}
+@media(max-width:680px) {
+  .sale-lifestyle { min-height:clamp(37.5rem,168vw,45rem); align-items:start; padding:2rem var(--gutter); }
+  .sale-lifestyle-photo img { object-position:center bottom; }
+  .sale-lifestyle::after { background:linear-gradient(180deg,#100705e9 0%,#190a09a9 27%,transparent 62%); }
+  .sale-lifestyle-copy h2 { font-size:clamp(2.85rem,10vw,4.2rem); }
+  .sale-lifestyle-line { margin-bottom:.55rem; font-size:.99rem; }
+  .sale-lifestyle-offer { margin:.55rem 0; font-size:.79rem; }
+}
+.gift-showcase { position:relative; }
+.gift-showcase > img { width:100%; height:auto; }
+.gift-image-link {
+  position:absolute;
+  left:14.3%;
+  top:75.25%;
+  transform:translate(-50%,-50%);
+  width:18.3%;
+  height:9%;
+  min-width:44px;
+  min-height:44px;
+  border-radius:2rem;
+}
+.product-orbit {
+  --orbit-bottle-width:clamp(66px,8.1vw,122px);
+  --orbit-radius:clamp(96px,11.7vw,180px);
+  --orbit-depth:56px;
+}
+.orbit-art {
+  position:relative;
+  width:calc(var(--orbit-bottle-width) * 3);
+  height:calc(var(--orbit-bottle-width) * 3.76);
+  transform:translate(var(--g-x,0px),var(--g-y,0px));
+  transition:transform .22s ease-out;
+  isolation:isolate;
+}
+.orbit-position {
+  position:absolute;
+  width:var(--orbit-bottle-width);
+  bottom:0;
+  left:50%;
+  transform:translate(calc(-50% + var(--orbit-radius) * var(--orbit-x)),calc(var(--orbit-depth) * var(--orbit-y))) scale(var(--orbit-scale));
+  transform-origin:50% 100%;
+}
+.orbit-position:nth-child(1) { --orbit-x:0; --orbit-y:0; --orbit-scale:1.12; z-index:1000; }
+.orbit-position:nth-child(2) { --orbit-x:-.866; --orbit-y:-.75; --orbit-scale:.8275; z-index:250; }
+.orbit-position:nth-child(3) { --orbit-x:.866; --orbit-y:-.75; --orbit-scale:.8275; z-index:250; }
+.orbit-position::before {
+  content:"";
+  position:absolute;
+  inset:auto 12% -4px;
+  height:12px;
+  border-radius:50%;
+  background:#100704bc;
+  filter:blur(5px);
+}
+.product-orbit .orbit-bottle:first-child {
+  position:relative;
+  width:100%;
+  animation:none;
+  transform:none;
+  translate:none;
+  scale:none;
+}
+.orbit-bottle--quilombo:first-child { --frame:0%; }
+.orbit-bottle--the-geechee:first-child { --frame:50%; }
+.orbit-bottle--the-carib:first-child { --frame:99.3%; }
+.orbit-controls {
+  position:absolute;
+  top:calc(100% + 4px);
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  align-items:center;
+  gap:.2rem;
+  padding:0 .2rem;
+  border:1px solid #e9b65f59;
+  border-radius:2rem;
+  background:#1b0b07e8;
+  pointer-events:auto;
+  white-space:nowrap;
+}
+.orbit-controls button {
+  display:grid;
+  place-items:center;
+  min-width:28px;
+  min-height:34px;
+  padding:0 .2rem;
+  border:0;
+  background:none;
+  color:var(--ivory);
+  font-size:.74rem;
+}
+.orbit-controls [data-orbit-step] { font-size:1.28rem; }
+.orbit-controls [data-orbit-toggle] { padding-inline:.4rem; }
+.orbit-dot::before {
+  content:"";
+  width:.36rem;
+  height:.36rem;
+  border:1px solid #edc783;
+  border-radius:50%;
+}
+.orbit-dot[aria-pressed="true"]::before { background:#edc783; }
+.scene-bottles.product-orbit,[data-slide="1"] .product-orbit { bottom:6.85rem; }
+@media (max-width:680px) {
+  .scene-bottles.product-orbit,[data-slide="1"] .product-orbit {
+    --orbit-bottle-width:clamp(57px,15vw,85px);
+    --orbit-radius:clamp(63px,18vw,101px);
+    --orbit-depth:30px;
+    bottom:6.6rem;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .orbit-art { transform:none; }
+}
+@media(min-width:1050px) {
+  .signature-copy { position:relative; }
+  .signature-copy .variant-purchase { justify-content:flex-end; }
+  .signature-copy .variant-purchase > p { position:absolute; right:1.15rem; top:3.75rem; }
+  .gourmet-promo h2 { font-size:clamp(2.8rem,4.05vw,3.8rem); }
+  .gourmet-gifts .promo-copy { max-width:none; }
+}
+@media(max-width:1020px) {
+  .gourmet-home .holiday-footer .footer-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .holiday-footer .newsletter { grid-column:1/-1; max-width:30rem; }
+  .scene-bottles { right:var(--gutter); }
+}
+@media(max-width:680px) {
+  .gourmet-slide { min-height:660px; background-position:65% center; }
+  .scene-copy h1,.scene-copy h2 { font-size:clamp(3.35rem,11vw,4.8rem); }
+  .scene-bottles,[data-slide="1"] .scene-bottles { bottom:4.2rem; right:8vw; }
+  .gourmet-sale .promo-copy,.gourmet-sale .promo-art { grid-area:auto; }
+  .gourmet-sale .promo-copy { grid-row:1; }
+  .gourmet-sale .promo-art,.gourmet-gifts .promo-art { justify-self:center; }
+  .gourmet-promo { min-height:auto; padding-block:2.3rem; background-position:60% center; }
+  .gourmet-home .promo-art .bottle { width:clamp(45px,13vw,65px); }
+  .gourmet-home .holiday-footer .footer-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}

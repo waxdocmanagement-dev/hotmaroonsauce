@@ -1,0 +1,16 @@
+{
+  "name": "hot-maroon-sauce",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-08-13",
+  "triggers": {"crons": ["*/5 * * * *"]},
+  "ratelimits": [
+    {"name": "ACCOUNT_LIMITER", "namespace_id": "7601", "simple": {"limit": 5, "period": 60}},
+    {"name": "SUPPORT_LIMITER", "namespace_id": "7602", "simple": {"limit": 15, "period": 60}},
+    {"name": "STORE_LIMITER", "namespace_id": "7603", "simple": {"limit": 30, "period": 60}},
+    {"name": "CHECKOUT_LIMITER", "namespace_id": "7604", "simple": {"limit": 5, "period": 60}}
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  }
+}
