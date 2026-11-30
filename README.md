@@ -15,6 +15,10 @@ Open the localhost URL printed by Wrangler. Check the homepage, Hot and Mild sel
 
 ## Deploy from GitHub to Cloudflare
 
+For the existing `hotmaroonsauce.pages.dev` project, use the repository root, production branch `main`, build command `npm run build:pages`, and build output directory `dist`. Pages serves the storefront and catalog without a database binding. The Workers setup below supports scheduled order emails and Worker rate limit bindings.
+
+### Deploy as a Worker
+
 1. Push this directory to your GitHub repository.
 2. Connect the repository in Cloudflare Workers & Pages using Workers Builds.
 3. Use the repository root, leave the build command empty, and set the deploy command to `npm run deploy`. Match the Cloudflare Worker's name to the name in `wrangler.jsonc`.

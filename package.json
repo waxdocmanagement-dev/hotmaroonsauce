@@ -8,6 +8,7 @@
     "test": "node --check public/store.js && node --check public/services.js && node --experimental-sqlite --test",
     "dev": "npx --yes wrangler@4.169.0 dev",
     "deploy": "npx --yes wrangler@4.169.0 deploy",
-    "build": "npx --yes wrangler@4.169.0 deploy --dry-run"
+    "build": "npx --yes wrangler@4.169.0 deploy --dry-run",
+    "build:pages": "node scripts/build-pages.mjs"
   }
 }
